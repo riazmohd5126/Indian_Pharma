@@ -1,0 +1,6 @@
+pharmacy_name,phone,amount_due,invoice_number,invoice_date,days_overdue,last_payment_date,promises_made,promises_kept
+Ashish Medical,7817925100,12500,INV-2024-001,2026-04-15,22,2026-03-20,1,0
+Al-Faaiz Medical,9997816177,8700,INV-2024-003,2026-04-20,17,2026-04-01,0,0
+Husain Pharmacy,8368463034,45000,INV-2024-005,2026-03-25,43,2026-02-15,3,1
+S.H Medical,7668965306,3200,INV-2024-007,2026-04-28,9,2026-04-10,0,0
+Alfaje Medical,7417641609,0,,,0,2026-05-01,0,0
