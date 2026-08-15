@@ -1,0 +1,8 @@
+# pip fallback if uv isn't available — see CLAUDE.md § Conventions
+fastapi
+uvicorn
+plivo
+requests
+anthropic
+python-dotenv
+pytest

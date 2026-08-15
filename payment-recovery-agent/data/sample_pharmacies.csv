@@ -1,0 +1,7 @@
+# INVENTED test data only — per CLAUDE.md hard rule 5, real pharmacy names
+# and phone numbers must never go in this repo. Phone numbers below are not
+# real subscriber numbers.
+pharmacy_name,phone
+Test Chemist One,9000000001
+Test Medical Store Two,9000000002
+Sample Pharmacy Three,9000000003

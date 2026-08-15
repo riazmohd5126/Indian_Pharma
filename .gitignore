@@ -11,3 +11,6 @@ MR_Reports/failed/*
 pipeline.log
 /tmp/
 .DS_Store
+.env
+*.db
+.cache/

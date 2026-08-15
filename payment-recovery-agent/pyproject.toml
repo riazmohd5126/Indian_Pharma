@@ -1,0 +1,26 @@
+[project]
+name = "payment-recovery-agent"
+version = "0.1.0"
+description = "Hindi payment-recovery voice agent for Universal Healthcare Pharma"
+requires-python = ">=3.11"
+dependencies = [
+    "fastapi>=0.110",
+    "uvicorn>=0.29",
+    "plivo>=4.51",
+    "requests>=2.31",
+    "anthropic>=0.34",
+    "python-dotenv>=1.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["app", "scripts"]
