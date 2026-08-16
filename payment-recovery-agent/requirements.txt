@@ -1,6 +1,7 @@
 # pip fallback if uv isn't available — see CLAUDE.md § Conventions
 fastapi
 uvicorn
+python-multipart
 plivo
 requests
 anthropic
